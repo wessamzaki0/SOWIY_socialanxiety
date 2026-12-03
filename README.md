@@ -36,9 +36,9 @@
 ## 📌Roles & Responsibilities :
 
 - Content Writing : Responsible for scriptwriting, and developing awareness messages by mostafa & wessam
-- Acting and Filming : Responsible for portraying the characters and performing the required scenes mainly by Khaled , mohammed 
+- Acting and Filming : Responsible for portraying the characters and performing the required scenes mainly by Khaled , mohammed ، manar 
 - Directing and Editing : Responsible for organizing scenes, editing footage, and producing the final video mainly by mostafa , mohammed , hamza , wessam
-- Marketing and Publishing : Responsible for managing social media platforms, publishing content, and engaging with the audience by wessam & hamza
+- Marketing and Publishing : Responsible for managing social media platforms, publishing content, and engaging with the audience by wessam & hamza & manar
 - Management and Organization : Responsible for monitoring workflow, distributing tasks, coordinating team members, and ensuring adherence to deadlines by wessam
   
 ## 📈📉KPIS :
