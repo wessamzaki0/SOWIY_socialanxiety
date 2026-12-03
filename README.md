@@ -35,10 +35,10 @@
 ![Mockup here](https://github.com/wessamzaki0/Sawiy-social-Anxiety/blob/10fc28fc7731ee3152307f9e1da7bb95d0607b9f/project%20images/sowiy%20logo%20mockup.png)
 ## 📌Roles & Responsibilities :
 
-- Content Writing : Responsible for scriptwriting, and developing awareness messages by mostafa & wessam & manar
+- Content Writing : Responsible for scriptwriting, and developing awareness messages by mostafa & wessam
 - Acting and Filming : Responsible for portraying the characters and performing the required scenes mainly by Khaled , mohammed 
-- Directing and Editing : Responsible for organizing scenes, editing footage, and producing the final video mainly by mostafa 
-- Marketing and Publishing : Responsible for managing social media platforms, publishing content, and engaging with the audience by manar & hamza
+- Directing and Editing : Responsible for organizing scenes, editing footage, and producing the final video mainly by mostafa , mohammed , hamza , wessam
+- Marketing and Publishing : Responsible for managing social media platforms, publishing content, and engaging with the audience by wessam & hamza
 - Management and Organization : Responsible for monitoring workflow, distributing tasks, coordinating team members, and ensuring adherence to deadlines by wessam
   
 ## 📈📉KPIS :
