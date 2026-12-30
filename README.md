@@ -44,12 +44,14 @@
 ## 📈📉KPIS :
 
 ## 👨‍🏫Instructor : 
-Ali Abdelrasoul 
-## 📂Project Files :
-``` bash
-git clone [https://drive.google.com/drive/folders/1-yBVfDE3PHN8Br3-Cu9JwV5UDesv4joV]
-cd project
- DEMO:
-git clone [https://drive.google.com/file/d/1I-4S0-rLSYeLPpJaIIssMFF1S2D6CW0I/view?usp=drivesdk]
-cd demo
+Ali Abdelrasoul
+
+## 📁 Project Files
+
+[📂 Open Project Folder](https://drive.google.com/drive/folders/1-yBVfDE3PHN8Br3-Cu9JwV5UDesv4joV)
+
+## 🎬 Demo
+
+[▶️ Watch Demo](https://drive.google.com/file/d/1I-4S0-rLSYeLPpJaIIssMFF1S2D6CW0I/view?usp=drivesdk)
+
 
